@@ -165,13 +165,13 @@ func TestVerifyData(t *testing.T) {
 			db:           "/" + dbName,
 		},
 		{
-			image:        "cockroachdb/cockroach:v21.2.0",
+			image:        "cockroachdb/cockroach:v22.1.0",
 			cmd:          []string{"start-single-node", "--insecure"},
 			port:         26257,
 			userPassword: "root",
 		},
 		{
-			image:        "cockroachdb/cockroach:v21.2.12",
+			image:        "cockroachdb/cockroach:v22.1.1",
 			cmd:          []string{"start-single-node", "--insecure"},
 			port:         26257,
 			userPassword: "root",
