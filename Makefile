@@ -4,7 +4,7 @@ build:
 
 .PHONY: clean
 clean:
-	@rm -f pgverify coverage.txt ||:
+	@rm -f pgverify ||:
 	@rm -rf .bin ||:
 	@go clean -testcache ||:
 
@@ -22,7 +22,7 @@ unit-test:
 
 .PHONY: test
 test:
-	go test -v -cover -coverprofile coverage.txt -covermode=atomic -race ./...
+	go test -v -race ./...
 
 
 ################################################################################
